@@ -1,0 +1,50 @@
+:root {
+  --color-oscuro: #1e1b18;      /* Color oscuro rústico */
+  --color-fuego: #d35400;       /* Naranja fogón */
+  --color-fondo-claro: #fcf8f2; /* Crema pergamino */
+}
+
+body {
+  background-color: var(--color-fondo-claro);
+  color: var(--color-oscuro);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: var(--color-oscuro) ;
+}
+
+.navbar-brand img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(30, 27, 24, 0.75), rgba(30, 27, 24, 0.75)),url(/public/Imagenes/1000352087.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 110px 0;
+}
+
+.btn-fuego {
+  background-color: var(--color-fuego);
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-fuego:hover {
+  background-color: #b94600;
+  color: white;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.navbar .nav-link{
+  color: var(--color-fondo-claro);
+}
