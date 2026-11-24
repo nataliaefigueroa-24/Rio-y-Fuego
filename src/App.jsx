@@ -1,5 +1,7 @@
 import React from 'react';
 import './App.css';
+import { Navbar } from './components/Navbar';
+
 
 function App() {
   return (
@@ -8,8 +10,7 @@ function App() {
       <nav className="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
         <div className="container">
           <a className="navbar-brand d-flex align-items-center gap-2" href="#inicio">
-            <img src="/Imagenes/LOGO MUCHA INFO.png" alt="Logo Hostel Río y Fuego" />
-          
+            <img src="../Imagenes/LIMPIO LOGO.png" alt="Logo nav" />        
           </a>
 
           <button
