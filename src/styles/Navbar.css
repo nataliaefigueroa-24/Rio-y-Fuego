@@ -1,0 +1,47 @@
+.navbar {
+  width: 100%;
+  background-color: var(--color-fondo-claro) !important;
+  border-bottom: 1px solid rgba(30, 27, 24, 0.12);
+  padding: 0.5rem 0;
+}
+
+.navbar-brand img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  transition: height 0.2s ease;
+}
+
+.navbar .nav-link {
+  font-family: 'Macondo Swash Caps', cursive !important;
+  font-size: 1.1rem;
+  color: var(--color-oscuro) !important;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--color-fuego) !important;
+}
+
+/* Laptop (desde 992px) */
+@media (min-width: 992px) {
+  .navbar-brand img {
+    height: 52px;
+  }
+
+  .navbar .nav-link {
+    font-size: 1.2rem;
+  }
+}
+
+/* PC de escritorio (desde 1400px) */
+@media (min-width: 1400px) {
+  .navbar-brand img {
+    height: 58px;
+  }
+
+  .navbar .nav-link {
+    font-size: 1.3rem;
+  }
+}
