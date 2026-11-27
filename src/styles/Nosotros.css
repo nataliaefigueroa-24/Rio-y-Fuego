@@ -20,12 +20,13 @@
   font-size: clamp(2.2rem, 5vw, 3.4rem);
   margin: 0;
    --color-opciones: #ffc107;
+   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.46);
 
 }
 
 .nosotros-subtitulo {
   font-family: "Playwrite US Trad", cursive;
-  font-size: clamp(0.55rem, 1.2vw, 1.8rem);
+  font-size: clamp(0.85rem, 1.25vw, 1.05rem);
   margin: 0.35rem 0 0;
   color: var(--color-oscuro);
   opacity: 0.85;
@@ -48,6 +49,7 @@
   aspect-ratio: 5 / 5;
   overflow: hidden;
   cursor: pointer;
+ 
 }
 
 .carrusel-foto {
@@ -56,6 +58,7 @@
   object-fit: cover;
   display: block;
   transition: transform 0.35s ease, filter 0.35s ease;
+ 
 }
 
 .carrusel-item:hover .carrusel-foto {
