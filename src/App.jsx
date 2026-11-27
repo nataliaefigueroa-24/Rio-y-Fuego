@@ -6,6 +6,7 @@ import { Inicio } from './pages/Inicio';
 import { Nosotros } from './pages/Nosotros';
 import { Habitaciones } from './pages/Habitaciones';
 import { Contacto } from './pages/Contacto';
+import { Footer } from './components/Footer';
 
 export function App() {
   return (
@@ -22,12 +23,7 @@ export function App() {
           </Routes>
         </div>
 
-        <footer className="bg-dark text-white text-center py-4 w-100">
-          <div className="container-fluid px-3 px-md-4 px-lg-5">
-            <p className="mb-1 fw-bold">Hostel Río y Fuego - Lo de Maury</p>
-            <p className="mb-0 text-muted small">© 2026 Todos los derechos reservados.</p>
-          </div>
-        </footer>
+        <Footer />
       </div>
     </BrowserRouter>
   );

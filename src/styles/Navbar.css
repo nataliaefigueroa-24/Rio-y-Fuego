@@ -1,28 +1,26 @@
 .navbar {
   width: 100%;
-  background-color: var(--color-fondo-claro) !important;
+  background-color: rgba(252, 248, 242, 0.8);
   border-bottom: 1px solid rgba(30, 27, 24, 0.12);
   padding: 0.5rem 0;
+  font-family: 'Macondo Swash Caps', cursive;
+ 
+
 }
 
 .navbar-brand img {
-  height: 44px;
+  height: 100px;
   width: auto;
-  object-fit: contain;
-  transition: height 0.2s ease;
+ 
 }
 
-.navbar .nav-link {
-  font-family: 'Macondo Swash Caps', cursive !important;
+.navbar .nav-link:hover {
   font-size: 1.1rem;
-  color: var(--color-oscuro) !important;
+  color:var(--color-fuego);
   transition: color 0.2s ease;
+
 }
 
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-  color: var(--color-fuego) !important;
-}
 
 /* Laptop (desde 992px) */
 @media (min-width: 992px) {
@@ -30,9 +28,7 @@
     height: 52px;
   }
 
-  .navbar .nav-link {
-    font-size: 1.2rem;
-  }
+ 
 }
 
 /* PC de escritorio (desde 1400px) */

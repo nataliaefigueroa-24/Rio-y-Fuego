@@ -2,15 +2,16 @@
   --color-oscuro: #1e1b18;      /* Color oscuro rústico */
   --color-fuego: #d35400;       /* Naranja fogón */
   --color-fondo-claro: #fcf8f2; /* Crema pergamino */
+  --color-opciones: #ffc107;
+  
 }
 
 body {
   margin: 0;
   background-image: url('/Imagenes/1000352087.jpg');
   background-size: cover;
-  background-position: center bottom; /* o probá: center 75% */
+  background-position: center 45%;
   background-repeat: no-repeat;
-  background-attachment: fixed; /* opcional: queda fija al hacer scroll */
 }
 
 
@@ -23,7 +24,7 @@ body {
 
 .macondo-swash-caps-regular {
   font-family: "Macondo Swash Caps", cursive;
-  font-weight: 400;
+  font-weight: 300;
   font-style: normal;
 }
 
@@ -36,12 +37,27 @@ body {
 }
 
 h1{
-  font-family:  "Macondo Swash Caps"
+  font-family:  "Macondo Swash Caps";
+  color: var(--color-opciones)
+
 
 }
 
-p{
-  font-family: "Playwrite US Trad", cursive;
-  
+p {
+  font-family:"Macondo Swash Caps", cursive;
+  color: var(--color-fondo-claro);
+  font-style: normal;
+  font-size: 1rem;
+   
 }
+
+p.bajada-linea{
+  font-family: "Playwrite US Trad" , cursive;
+  font-size: 1.4rem;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-fondo-claro);
+
+}
+
 
