@@ -2,16 +2,21 @@ import { useState, useEffect, useRef } from 'react';
 import '../styles/Nosotros.css';
 
 const galeriaNosotros = [
-  { src: '/Imagenes/1000352089.jpg', alt: 'Frente y cartel de Río y Fuego Hostel' },
-  { src: '/Imagenes/1000352087.jpg', alt: 'Ingreso y patio delantero del hostel' },
-  { src: '/Imagenes/1000351004.jpg', alt: 'Patio con árbol y hamaca paraguaya' },
-  { src: '/Imagenes/1000336458.jpg', alt: 'Comedor y paso hacia el patio' },
-  { src: '/Imagenes/1000336460.jpg', alt: 'Sala de estar con vinilos y futón' },
-  { src: '/Imagenes/1000336462.jpg', alt: 'Rincón de lectura y descanso' },
-  { src: '/Imagenes/1000336464.jpg', alt: 'Sillón y pared de ladrillo con cartel de charlas' },
-  { src: '/Imagenes/1000341230.jpg', alt: 'Habitación con dos camas individuales' },
-  { src: '/Imagenes/1000359530.jpg', alt: 'Habitación con cucheta y cama individual' },
-  { src: '/Imagenes/1000359532.jpg', alt: 'Vista de la habitación compartida' },
+  { src: 'public/Imagenes/10002649244.jpg', alt: 'Ambiente interior y comedor del hostel' },
+  { src: 'public/Imagenes/1000243629.webp', alt: 'Rincón verde bajo el limonero y banco de madera' },
+  {src: 'public/Imagenes/1000392573.jpg', alt: 'detalle punto y puntada'},
+  { src: 'public/Imagenes/1000264924.jpg', alt: 'Salón de noche con asador, luces cálidas y asientos de pallets' },
+  { src: 'public/Imagenes/1000300157.jpg', alt: 'Galería con platos decorativos y sillones de pallets' },
+  { src: 'public/Imagenes/1000300167.jpg', alt: 'Mate, termo y tapiz artesanal sobre mesa de madera' },
+  { src: 'public/Imagenes/1000326341.jpg', alt: 'Encuentro nocturno en el patio techado' },
+  {src: 'public/Imagenes/1000392581.jpg', alt: 'Lilas'},
+  {src: 'public/Imagenes/1000392579.jpg', alt: 'Galeria luz tunel'},
+  { src: 'public/Imagenes/1000326348.jpg', alt: 'Noche de fuego y porción de pizza al aire libre' },
+  { src: 'public/Imagenes/1000331623.jpg', alt: 'Descanso y meditación en el patio al aire libre' },
+  { src: 'public/Imagenes/1000336458.jpg', alt: 'Comedor y paso hacia el patio' },
+  { src: 'public/Imagenes/1000336460.jpg', alt: 'Sala de estar con vinilos y futón' },
+  {src: 'public/Imagenes/1000392577.jpg', alt: 'Limon fresco'},
+  {src: 'public/Imagenes/1000392575.jpg', alt: 'Naturaleza viva'},
 ];
 
 export function Nosotros() {

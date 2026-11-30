@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import '../styles/Inicio.css';
 
 const desktopSlides = [
@@ -32,6 +33,7 @@ const mobileSlides = [
 ];
 
 export function Inicio() {
+  const navigate = useNavigate();
   const [isMobile, setIsMobile] = useState(() => window.innerWidth < 768);
   const [currentIndex, setCurrentIndex] = useState(0);
 
@@ -61,12 +63,7 @@ export function Inicio() {
   }, [slides.length]);
 
   const handleReservarClick = () => {
-    const contactoSection = document.getElementById('contacto');
-    if (contactoSection) {
-      contactoSection.scrollIntoView({ behavior: 'smooth' });
-      return;
-    }
-    window.location.hash = '#/contacto';
+    navigate('/contacto');
   };
 
   return (
@@ -100,7 +97,7 @@ export function Inicio() {
           <p className="inicio-tagline">
             "Un lugar para compartir historias y buenos momentos"
           </p>
-          
+
           <button
             type="button"
             className="inicio-btn-reservar"
